@@ -16,7 +16,7 @@ go ahead and download the
 [board datasheet](https://www.st.com/resource/en/user_manual/dm00244518-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf)
 for it.
 The simplest way to start is to get an STM32 Nucleo board and use the
-[STM32 bare-metal IDE](https://cpq.github.io/stm32/) to build, flash, and debug your firmware.
+[STM32 bare-metal IDE](https://cpq.github.io/stm32/) to build, flash, and debug your firmware - open it in a separate tab and skip ahead to the Introduction section.
 If you prefer to use tools on your workstation, read on to the next chapter.
 
 ## Tools setup
