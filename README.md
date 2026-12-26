@@ -11,8 +11,10 @@ framework. This guide explains the fundamentals, and helps to understand how
 embedded frameworks like Cube, Keil, Arduino, and others, work.
 
 In this tutorial we'll use the **Nucleo-F429ZI** development board, so
-go ahead and download the mcu datasheet and the board datasheet for it.
-
+go ahead and download the
+[mcu datasheet](https://www.st.com/resource/en/reference_manual/dm00031020-stm32f405-415-stm32f407-417-stm32f427-437-and-stm32f429-439-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf) and the
+[board datasheet](https://www.st.com/resource/en/user_manual/dm00244518-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf)
+for it.
 The simplest way to start is to get an STM32 Nucleo board and use the
 [STM32 bare-metal IDE](https://cpq.github.io/stm32/) to build, flash, and debug your firmware.
 If you prefer to use tools on your workstation, read on to the next chapter.
